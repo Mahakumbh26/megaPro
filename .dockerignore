@@ -1,0 +1,37 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info
+.eggs
+*.egg
+.venv
+venv
+env
+.env.local
+.env.*.local
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# Tests & docs
+tests
+test_*
+*_test.py
+*.md
+!DOCUMENTATION.md
+
+# Misc
+*.log
+.DS_Store
+docker-compose*.yml
+.docker

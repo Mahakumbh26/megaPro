@@ -1,0 +1,44 @@
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+psycopg2-binary
+geoalchemy2
+
+# GIS / KML processing
+geopandas
+shapely
+fiona
+pyproj
+
+# Utilities
+python-dotenv
+lxml
+python-multipart
+
+# Additional dependencies for up44.py and events.py
+httpx
+requests
+matplotlib
+scikit-learn
+pandas
+cachetools
+earthengine-api
+geopy
+python-dateutil
+streamlit
+folium
+streamlit-folium
+xarray
+rioxarray
+rasterio
+pystac-client
+scipy
+
+# Water well detection (YOLO)
+ultralytics
+torch
+
+# Prometheus metrics
+prometheus-client

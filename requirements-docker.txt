@@ -1,0 +1,37 @@
+# Slim requirements for Docker (API only - excludes Streamlit/folium for smaller image)
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+psycopg2-binary
+geoalchemy2
+
+# GIS / KML processing
+geopandas
+shapely
+fiona
+pyproj
+
+# Utilities
+python-dotenv
+lxml
+python-multipart
+
+# API dependencies
+httpx
+requests
+matplotlib
+scikit-learn
+pandas
+cachetools
+earthengine-api
+geopy
+python-dateutil
+
+# Raster / EO
+xarray
+rioxarray
+rasterio
+pystac-client
+scipy
